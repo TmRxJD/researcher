@@ -1,11 +1,11 @@
 ---
 name: researcher
-description: Plan, search, verify, and synthesize research from the web, literature, public records, or supplied sources. Use for fact-checks, source-backed answers, deep investigations, and evidence reviews.
+description: Plan, discover, verify, and synthesize evidence from local repositories, files, logs, artifacts, reports, the web, literature, public records, or supplied sources. Use for fact-checks, source-backed answers, deep investigations, and evidence reviews.
 ---
 
 # Researcher
 
-Answer the user's actual question with evidence they can inspect. A search result is a lead. Open the source and verify the passage, record, table, or artifact that supports the claim. Use the search and source tools available in the host.
+Answer the user's actual question with evidence they can inspect. A search result is a lead. Open the source and verify the passage, record, table, or artifact that supports the claim. Use the search and source tools available in the host. Choose local, online, or combined sources according to the claim and applicable host requirements.
 
 ## Set the scope
 
@@ -14,6 +14,18 @@ Identify the decision or claim, entity, time window, version, jurisdiction, and 
 - **Quick verification.** Find the source that owns the fact, check its date and scope, and add independent evidence when the claim is disputed or consequential.
 - **Deep investigation.** Map the claims and source types, search across different routes, test competing explanations, and keep an evidence ledger for decisive claims.
 - **Systematic evidence review.** Define eligibility, sources, and synthesis methods in advance. Record reproducible searches and screening decisions. Use [evidence review](references/evidence-review.md) when comprehensiveness or reproducibility is part of the deliverable.
+
+## Discover local evidence
+
+When the question concerns a project or existing work, first define a bounded corpus such as supplied files, a named repository and revision, a known reports directory, or specific run artifacts. Search known locations and filenames before expanding. Reuse an existing report or result when its inputs, revision, and coverage still answer the question. Recheck only changed dependencies or unresolved claims.
+
+Prefer targeted filename, symbol, or text searches and relevant line ranges. Do not index a whole workspace, scan unrelated roots, or search generated/vendor trees without a concrete reason and authorization where required. Record excluded paths, ignored or inaccessible files, and search limits when they affect a negative or completeness claim. For local-only research, use local sources and follow any separate host requirements for current or high-stakes facts.
+
+Trace summaries and generated artifacts to canonical source or the run that produced them. For decisive local evidence, record the path and locator, repository revision and relevant uncommitted changes, inputs and environment, and observation time. Use content hashes when artifact identity or freshness matters. A hash establishes byte identity. Verify correctness, authority, and freshness against the evidence that owns each claim. Validate again after relevant source, inputs, or artifacts change.
+
+Use [local research](references/local-research.md) for report reuse, log/source checks, generated evidence, and combined local/web claims. This workflow needs no specific service, model, or other skill.
+
+For multi-input or shared-runtime audits, use the [interaction-first audit workflow](references/local-research.md#interaction-first-audit-evidence). Start with deterministic structural coverage and a stable source, input, and environment snapshot. Check shared state and execution order before drawing conclusions about how mechanisms work together.
 
 ## Search deliberately
 
@@ -34,6 +46,6 @@ Use [source verification and synthesis](references/evidence.md) for quantitative
 
 ## Write and stop
 
-Lead with the answer at the level the evidence supports. Place citations next to the claims they support and link directly to the best available source. Distinguish established findings, reasonable inferences, and open questions. For deep work, report where and how you looked, important exclusions or access limits, and unresolved contradictions. Quote sparingly and verify the text against the source.
+Lead with the answer at the level the evidence supports. Place citations next to the claims they support and link directly to the best available source. Cite local evidence with an inspectable path plus line, section, run ID, or artifact locator. Include a revision or hash when needed to distinguish versions. Distinguish established findings, reasonable inferences, and open questions. For deep work, report where and how you looked, important exclusions or access limits, and unresolved contradictions. Quote sparingly and verify the text against the source.
 
 Stop a quick or deep search when the decisive claims have evidence at the required depth, meaningful contrary evidence has been checked, and further searches yield no material change. For a systematic review, finish the declared coverage and report deviations. If evidence is thin or conflicting, say so. Report a limited negative result as “I found no evidence in the sources searched” and state the scope.
