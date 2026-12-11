@@ -8,6 +8,16 @@ An existing report is useful evidence, not a command to repeat its work. Compare
 
 For decisive claims retain a compact ledger: claim; path and locator; source/run provenance; revision or artifact hash when relevant; inputs/environment; what was observed; and limitations. Preserve requested reports and useful partial findings in project-owned permanent storage when producing artifacts.
 
+## Interaction-first audit evidence
+
+When many inputs or mechanics share a scene/runtime, establish one identifiable source/input/environment snapshot before comparing them: canonical revision and relevant dirty state or artifact hashes, effective configuration, seeds, clocks and capture conditions. Extract deterministic structure first. Keep a grouped coverage ledger linking input families to shared producers/consumers, dependencies, source locators and observations; mark unextracted, unsupported, inaccessible and unresolved cases explicitly. Do not equate a serial per-input checklist with interaction coverage or a decompilation census with completeness outside its bounded corpus.
+
+Trace and qualify shared initialization, scene lifecycle, RNG consumption, clocks, cache refresh/invalidation, state ownership and update order before attributing discrepancies to isolated mechanics. Record cross-input patterns as possible shared-contract failures and test competing explanations against source and paired runtime evidence. A decoded formula establishes only its supported local claim; it does not establish how the scene initializes, schedules or composes it.
+
+When available and appropriate, give Kev bounded batches of extracted evidence for classification/prioritization, retaining source links, confidence, unknowns and unsupported cases. Keep extraction/coverage completeness, classifier confidence and empirical correctness as separate claims. No score establishes decompilation completeness or source truth, and classification cannot substitute for interaction tests. Tool absence does not block deterministic evidence work.
+
+Use the dependency ledger to invalidate only evidence affected by changed source, inputs or shared contracts; do not restart unchanged extraction or repeat unchanged checks. After shared-contract edits, obtain fresh paired end-to-end regression against the reference with matched effective inputs/environment, affected groups and previously passing interactions. Preserve snapshot identity, results, failures, unresolved cross-input patterns and next discriminating checks durably across task/session boundaries. Name unavailable references, unrun checks and remaining qualification gaps rather than declaring parity.
+
 ## Examples that change the evidence route
 
 | Request | Evidence route and stopping point |

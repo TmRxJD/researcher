@@ -25,6 +25,8 @@ Trace summaries and generated artifacts to canonical source or the run that prod
 
 Use [local research](references/local-research.md) for report reuse, log/source checks, generated evidence, and combined local/web claims. This workflow needs no specific service, model, or other skill.
 
+For multi-input or shared-runtime audits, use the interaction-first workflow in [local research](references/local-research.md#interaction-first-audit-evidence): deterministic structural coverage precedes model classification, and isolated mechanism findings do not prove scene composition. Preserve a stable source/input/environment snapshot and distinguish extraction completeness, evidence-linked classifier confidence and empirical correctness.
+
 ## Search deliberately
 
 1. Split the question into independent lookup intents. For general web search start with one named target and one discriminator or a short natural question. Use domain and date filters where supported. Apply host batch and length rules. Preserve identifiers, names, search syntax, and exact error fragments that carry meaning.
