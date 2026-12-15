@@ -1,4 +1,4 @@
-# Researcher
+# Researcher — Follow the Claim to Its Source
 
 The release notes say a feature shipped.
 
